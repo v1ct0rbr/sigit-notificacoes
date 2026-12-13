@@ -1,0 +1,54 @@
+spring:
+  application:
+    name: sigi-notificacoes
+  config:
+    import:
+      - optional:file:.env[.properties]
+      - classpath:sigi-core.yml
+  datasource:
+    hikari:
+      connection-init-sql: SET search_path TO notificacoes
+  jpa:
+    properties:
+      hibernate:
+        default_schema: notificacoes
+  cache:
+    type: redis
+    redis:
+      time-to-live: 10m
+      key-prefix: "sigi:"
+      cache-null-values: false
+
+server:
+  port: ${NOTIFICACOES_PORT:8098}
+
+sigi:
+  mail:
+    from: ${MAIL_FROM:notificacoes@der.pb.gov.br}
+  notification:
+    hub:
+      # Serviço dedicado ao hub: agrega a caixa de todos os schemas que
+      # possuem a tabela notificacao (inclusive este).
+      enabled: ${SIGI_NOTIFICATION_HUB_ENABLED:true}
+      schemas: ${SIGI_NOTIFICATION_HUB_SCHEMAS:inspecoes,agendamento,forms,noticias,incidentes,rh,checklist,cadastro,almoxarifado,utilidades,pbdoc,seguir}
+    push:
+      # Dispatcher Expo Push: envia só para tokens de aparelho registrados no
+      # MESMO grupo da notificação.
+      dispatch:
+        enabled: ${SIGI_PUSH_DISPATCH_ENABLED:true}
+      interval-ms: ${SIGI_PUSH_INTERVAL_MS:30000}
+      initial-delay-ms: ${SIGI_PUSH_INITIAL_DELAY_MS:15000}
+      expo-url: ${SIGI_PUSH_EXPO_URL:https://exp.host/--/api/v2/push/send}
+      access-token: ${SIGI_PUSH_ACCESS_TOKEN:}
+    digest:
+      # Resumo periódico por e-mail + in-app (respeita as preferências do usuário).
+      enabled: ${SIGI_NOTIFICATION_DIGEST_ENABLED:true}
+      cron: ${SIGI_NOTIFICATION_DIGEST_CRON:0 0 * * * *}
+
+springdoc:
+  api-docs:
+    groups:
+      enabled: true
+  swagger-ui:
+    tags-sorter: alpha
+    operations-sorter: alpha
