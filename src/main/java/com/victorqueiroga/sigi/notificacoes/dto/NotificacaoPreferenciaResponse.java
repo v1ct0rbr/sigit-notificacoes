@@ -1,9 +1,9 @@
-package pb.gov.der.sigi.notificacoes.dto;
+package com.victorqueiroga.sigi.notificacoes.dto;
 
 import java.time.Instant;
 import java.time.LocalTime;
 
-import pb.gov.der.sigi.notificacoes.entity.NotificacaoPreferencia;
+import com.victorqueiroga.sigi.notificacoes.entity.NotificacaoPreferencia;
 
 public record NotificacaoPreferenciaResponse(
         boolean pushAtivo,

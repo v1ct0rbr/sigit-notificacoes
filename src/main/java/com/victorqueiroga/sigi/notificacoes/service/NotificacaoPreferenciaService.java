@@ -1,4 +1,4 @@
-package pb.gov.der.sigi.notificacoes.service;
+package com.victorqueiroga.sigi.notificacoes.service;
 
 import java.time.Instant;
 import java.util.List;
@@ -7,10 +7,10 @@ import java.util.UUID;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import pb.gov.der.sigi.notificacoes.dto.NotificacaoPreferenciaRequest;
-import pb.gov.der.sigi.notificacoes.dto.NotificacaoPreferenciaResponse;
-import pb.gov.der.sigi.notificacoes.entity.NotificacaoPreferencia;
-import pb.gov.der.sigi.notificacoes.repository.NotificacaoPreferenciaRepository;
+import com.victorqueiroga.sigi.notificacoes.dto.NotificacaoPreferenciaRequest;
+import com.victorqueiroga.sigi.notificacoes.dto.NotificacaoPreferenciaResponse;
+import com.victorqueiroga.sigi.notificacoes.entity.NotificacaoPreferencia;
+import com.victorqueiroga.sigi.notificacoes.repository.NotificacaoPreferenciaRepository;
 
 @Service
 public class NotificacaoPreferenciaService {

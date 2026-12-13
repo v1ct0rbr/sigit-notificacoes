@@ -1,4 +1,4 @@
-package pb.gov.der.sigi.notificacoes.entity;
+package com.victorqueiroga.sigi.notificacoes.entity;
 
 import java.time.Instant;
 import java.time.LocalTime;

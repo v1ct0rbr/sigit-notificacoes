@@ -1,4 +1,4 @@
-package pb.gov.der.sigi.notificacoes.service;
+package com.victorqueiroga.sigi.notificacoes.service;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.any;
@@ -16,10 +16,10 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
-import pb.gov.der.sigi.notificacoes.dto.NotificacaoPreferenciaRequest;
-import pb.gov.der.sigi.notificacoes.dto.NotificacaoPreferenciaResponse;
-import pb.gov.der.sigi.notificacoes.entity.NotificacaoPreferencia;
-import pb.gov.der.sigi.notificacoes.repository.NotificacaoPreferenciaRepository;
+import com.victorqueiroga.sigi.notificacoes.dto.NotificacaoPreferenciaRequest;
+import com.victorqueiroga.sigi.notificacoes.dto.NotificacaoPreferenciaResponse;
+import com.victorqueiroga.sigi.notificacoes.entity.NotificacaoPreferencia;
+import com.victorqueiroga.sigi.notificacoes.repository.NotificacaoPreferenciaRepository;
 
 @ExtendWith(MockitoExtension.class)
 class NotificacaoPreferenciaServiceTest {

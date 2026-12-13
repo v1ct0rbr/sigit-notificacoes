@@ -1,4 +1,4 @@
-package pb.gov.der.sigi.notificacoes.controller;
+package com.victorqueiroga.sigi.notificacoes.controller;
 
 import java.util.UUID;
 
@@ -8,12 +8,12 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import pb.gov.der.sigi.core.exception.ApiException;
-import pb.gov.der.sigi.core.security.CurrentUser;
-import pb.gov.der.sigi.core.security.SecurityUtils;
-import pb.gov.der.sigi.notificacoes.dto.NotificacaoPreferenciaRequest;
-import pb.gov.der.sigi.notificacoes.dto.NotificacaoPreferenciaResponse;
-import pb.gov.der.sigi.notificacoes.service.NotificacaoPreferenciaService;
+import com.victorqueiroga.sigi.core.exception.ApiException;
+import com.victorqueiroga.sigi.core.security.CurrentUser;
+import com.victorqueiroga.sigi.core.security.SecurityUtils;
+import com.victorqueiroga.sigi.notificacoes.dto.NotificacaoPreferenciaRequest;
+import com.victorqueiroga.sigi.notificacoes.dto.NotificacaoPreferenciaResponse;
+import com.victorqueiroga.sigi.notificacoes.service.NotificacaoPreferenciaService;
 
 /** Preferências de notificação do usuário autenticado (hub). */
 @RestController

@@ -1,8 +1,8 @@
-package pb.gov.der.sigi.notificacoes.dto;
+package com.victorqueiroga.sigi.notificacoes.dto;
 
 import java.time.LocalTime;
 
-import pb.gov.der.sigi.notificacoes.entity.NotificacaoPreferencia;
+import com.victorqueiroga.sigi.notificacoes.entity.NotificacaoPreferencia;
 
 /** Atualização parcial das preferências de notificação do usuário. */
 public record NotificacaoPreferenciaRequest(
